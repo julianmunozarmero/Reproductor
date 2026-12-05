@@ -4,22 +4,31 @@ Reproductor de música y vídeo para Windows, gratuito y sin anuncios.
 Creado por **[Julián Andrés Muñoz Armero](https://github.com/julianmunozarmero)**: diseño,
 interfaz y desarrollo.
 
-- Biblioteca de música y vídeos con portadas, listas de reproducción y cola.
-- Reproduce prácticamente cualquier formato gracias a VLC.
-- Interfaz con efecto «liquid glass», modo claro y oscuro, y color de acento.
+- **Inicio** con lo que suena, lo escuchado recientemente, accesos rápidos y
+  mixes para ti (Mix del día, Novedades, Recién añadidas y mixes por artista).
+- **Biblioteca** de música y vídeos con portadas, listas de reproducción y cola.
+- **Explorar** por mixes, artistas y álbumes.
+- **Radio** por internet: emisoras destacadas sin anuncios, búsqueda mundial,
+  emisoras por país y tus favoritas, con el título de la canción en vivo.
+- **Descargas**: reproduce o añade a la biblioteca lo que bajaste.
+- **Paletas de colores**: Medianoche, Aurora, Atardecer, Océano, Sakura, Bosque,
+  Lavanda, Grafito y Alto contraste, en modo claro y oscuro.
+- Reproduce prácticamente cualquier formato gracias a VLC, con subtítulos y
+  pistas de audio.
 - Controles multimedia de Windows (teclas de volumen y reproducción, y panel de
-  medios).
-- Subtítulos y pistas de audio, mini reproductor, y continuar donde lo dejaste.
+  medios), y continuar donde lo dejaste.
 - Se actualiza solo desde este repositorio.
 
 ## Capturas
 
-![Reproduciendo, con el fondo que se adapta a la portada](capturas/1-reproduciendo.png)
+![Inicio](capturas/1-inicio.png)
 
 | | |
 |---|---|
-| ![Cola de reproducción](capturas/2-cola.png) | ![Biblioteca de música](capturas/3-biblioteca.png) |
-| ![Modo oscuro](capturas/4-reproduciendo-oscuro.png) | ![Ajustes y apoyo al proyecto](capturas/5-ajustes-apoyo.png) |
+| ![Explorar mixes](capturas/2-explorar.png) | ![Radio en vivo](capturas/3-radio.png) |
+| ![Biblioteca de música](capturas/4-biblioteca.png) | ![Reproduciendo](capturas/5-reproduciendo.png) |
+| ![Paletas de colores](capturas/6-paletas.png) | ![Modo claro, paleta Atardecer](capturas/7-claro.png) |
+| ![Ajustes, actualizaciones y apoyo](capturas/8-ajustes-apoyo.png) | |
 
 ## Descargar
 
