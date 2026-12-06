@@ -13,8 +13,8 @@ interfaz y desarrollo.
 - **Descargas**: reproduce o añade a la biblioteca lo que bajaste.
 - **Paletas de colores**: Medianoche, Aurora, Atardecer, Océano, Sakura, Bosque,
   Lavanda, Grafito y Alto contraste, en modo claro y oscuro.
-- **Cristal esmerilado** («liquid glass»): la barra, los menús y los diálogos
-  desenfocan lo que tienen detrás.
+- **Cristal líquido** («liquid glass»): la barra, los menús y los diálogos
+  desenfocan lo que tienen detrás, y los bordes del cristal curvan la luz.
 - Reproduce prácticamente cualquier formato gracias a VLC, con subtítulos y
   pistas de audio.
 - Controles multimedia de Windows (teclas de volumen y reproducción, y panel de
